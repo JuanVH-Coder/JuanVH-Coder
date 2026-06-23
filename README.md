@@ -1,261 +1,124 @@
-# Juan Esteban Vivas Hernández
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=150&section=header&text=Juan%20Esteban%20Vivas%20Hernandez&fontSize=32&fontColor=ffffff" />
+</p>
 
-**Ingeniero Mecatrónico | Desarrollo de software | Inteligencia artificial | Automatización | Experiencias interactivas**
+<h2 align="center">Ingeniero Mecatrónico | IA | Automatización | Desarrollo Interactivo</h2>
 
-Bogotá, Colombia
-Correo: [juanvivash15@gmail.com](mailto:juanvivash15@gmail.com)
-GitHub: [JuanVH-Coder](https://github.com/JuanVH-Coder)
-LinkedIn: [Juan Esteban Vivas Hernández](https://linkedin.com/in/juan-esteban-vivas-hernández-041501219)
+<p align="center">
+  Bogotá, Colombia · 
+  <a href="mailto:juanvivash15@gmail.com">juanvivash15@gmail.com</a> ·
+  <a href="https://github.com/JuanVH-Coder">GitHub</a> ·
+  <a href="https://linkedin.com/in/juan-esteban-vivas-hernández-041501219">LinkedIn</a>
+</p>
 
 ---
 
 ## Perfil
 
-Ingeniero Mecatrónico con experiencia en desarrollo de software, automatización, inteligencia artificial aplicada, análisis de datos e integración de sistemas interactivos.
+Ingeniero Mecatrónico con experiencia en desarrollo de software, inteligencia artificial aplicada, automatización, visión por computador, integración de APIs, Firebase, sensores y experiencias interactivas.
 
-He trabajado en proyectos que combinan software, hardware, visión por computador, sensores, APIs, bases de datos y despliegues en la nube. Mi experiencia se ha enfocado en construir soluciones funcionales para eventos, activaciones de marca, procesos internos y experiencias tecnológicas con usuarios reales.
-
-Actualmente me interesa seguir creciendo en áreas relacionadas con inteligencia artificial, RAG, automatización de procesos, visión por computador, data engineering y desarrollo de productos digitales.
+He trabajado en proyectos para activaciones de marca, eventos, automatización de procesos y soluciones que conectan software, hardware y datos.
 
 ---
 
-## Experiencia principal
+## Stack principal
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,cs,cpp,git,github,firebase,gcp,unity,arduino,raspberrypi" />
+</p>
+
+**IA y automatización:** Python, RAG, Selenium, visión por computador, APIs REST, Firebase, data pipelines.  
+**Desarrollo:** JavaScript, Unity, C#, HTML, CSS, Git, Netlify, Vercel, Railway.  
+**Mecatrónica:** Arduino, ESP32, sensores, cámaras, Leap Motion, MOSFETs, relés y pruebas en campo.
+
+---
+
+## Experiencia actual
 
 ### MOCION S.A.S.
-
-**Desarrollador Mecatrónico / IA / Experiencias Interactivas**
+**Desarrollador Mecatrónico / IA / Experiencias Interactivas**  
 2025 - Actualidad
 
-En MOCION he participado en proyectos de desarrollo tecnológico para experiencias interactivas, activaciones de marca y soluciones internas. Mi trabajo ha incluido desarrollo de software, integración de hardware, pruebas en campo, automatización, despliegues y soporte técnico durante eventos.
-
-Algunas de las actividades que he realizado:
-
-* Desarrollo de experiencias interactivas en Unity y web.
-* Integración de cámaras, sensores y sistemas de detección.
-* Desarrollo de soluciones con visión por computador e inteligencia artificial.
-* Integración de APIs REST y envío de datos a plataformas externas.
-* Monitoreo de métricas, registros y almacenamiento en Firebase.
-* Inyección y sincronización de información en plataformas como Evius.
-* Desarrollo y prueba de prototipos con microcontroladores.
-* Despliegue de aplicaciones y demos en Netlify, Vercel y Railway.
-* Soporte técnico en montajes, eventos y operación en campo.
-* Apoyo transversal a proyectos en Colombia y México.
+- Desarrollo de experiencias interactivas en Unity y web.
+- Implementación de soluciones con cámara, sensores e inteligencia artificial.
+- Integración de APIs REST, Firebase y plataformas externas como Evius.
+- Despliegue de demos y aplicaciones en Netlify, Vercel y Railway.
+- Soporte técnico en eventos, montajes y operación en campo.
+- Apoyo transversal en proyectos para Colombia y México.
 
 ---
 
 ## Proyectos destacados
 
-### IA de emociones para KLIM
-
-Desarrollo de una experiencia phygital basada en inteligencia artificial para analizar la reacción de usuarios durante una degustación de producto.
-
-El proyecto incluyó captura con cámara, calibración facial, análisis de expresiones, generación de un resultado visual con IA, almacenamiento en la nube y entrega del resultado mediante QR.
-
-Este desarrollo fue llevado a evento de lanzamiento y posteriormente preparado para una gira nacional en Bogotá, Medellín y Barranquilla.
-
-Tecnologías y conceptos utilizados:
-
-* Visión por computador
-* Captura de video
-* Análisis facial
-* Inteligencia artificial generativa
-* Firebase
-* Experiencia de usuario
-* QR y almacenamiento en la nube
-
----
-
-### Automatización documental y RAG jurídico
-
-Proyecto orientado a automatizar la consulta de publicaciones judiciales, descarga de documentos, clasificación automática y consulta mediante un sistema tipo RAG.
-
-El objetivo es facilitar la búsqueda y análisis de documentos jurídicos, permitiendo recuperar información relevante y responder con apoyo en fuentes.
-
-Tecnologías y conceptos utilizados:
-
-* Python
-* Selenium
-* Web scraping
-* Clasificación documental
-* Embeddings
-* RAG
-* Procesamiento de documentos
-* Organización automática de archivos
-
----
-
-### Mesa interactiva tipo Batak para Coca-Cola
-
-Desarrollo de una mesa interactiva con 16 pulsadores para una activación de marca. La dinámica consistía en presionar la mayor cantidad de botones en un tiempo límite de 20 segundos.
-
-El proyecto incluyó integración de hardware, control de pulsadores, lógica de conteo, pruebas eléctricas y soporte durante la puesta en marcha.
-
-Tecnologías y componentes utilizados:
-
-* Microcontroladores
-* Pulsadores
-* MOSFETs
-* Cableado
-* Fuentes de alimentación
-* Lógica de control
-* Pruebas en campo
-
----
-
-### Juego de carros para Jugo HIT
-
-Desarrollo de una experiencia interactiva tipo videojuego de carros para activación de marca.
-
-El trabajo incluyó lógica de movimiento, interacción de usuario, pruebas de funcionamiento y ajustes para mejorar la experiencia.
-
-Tecnologías utilizadas:
-
-* Unity
-* C#
-* Diseño de interacción
-* Pruebas funcionales
-
----
-
-### Lemon Joy Head Soccer
-
-Desarrollo de una experiencia interactiva con cámara y seguimiento de cabeza/rostro para controlar una dinámica visual.
-
-Tecnologías y conceptos utilizados:
-
-* Cámara
-* Tracking facial
-* Interacción por movimiento
-* Filtros visuales
-* Experiencia interactiva
-
----
-
-### Instaface
-
-Desarrollo de una experiencia digital basada en cámara para captura y transformación visual del usuario.
-
-El proyecto estuvo orientado a generar una experiencia simple, visual y compartible para activaciones digitales.
-
----
-
-## Stack técnico
-
-### Lenguajes
-
-* Python
-* JavaScript
-* C#
-* C/C++
-* PHP
-* SQL
-* HTML
-* CSS
-
-### Inteligencia artificial y automatización
-
-* RAG
-* Embeddings
-* Prompt engineering
-* Visión por computador
-* Selenium
-* Automatización con Python
-* Procesamiento de datos
-* Modelos de IA aplicados a experiencias
-
-### Web, cloud y datos
-
-* Firebase
-* Google Cloud Platform
-* APIs REST
-* JSON
-* Postman
-* cURL
-* Netlify
-* Vercel
-* Railway
-* Git / GitHub
-* Power BI
-* Looker Studio
-
-### Mecatrónica e interacción
-
-* Arduino
-* ESP32
-* Raspberry Pi
-* Sensores de presencia
-* Cámaras
-* Leap Motion
-* MOSFETs
-* Relés
-* Fuentes DC
-* Cableado y pruebas eléctricas
-* Unity
+<table>
+  <tr>
+    <td width="33%">
+      <img src="./assets/klim.jpg" width="100%" />
+      <h4>KLIM - IA de emociones</h4>
+      <p>Experiencia con cámara, análisis facial, IA generativa, Firebase y QR.</p>
+    </td>
+    <td width="33%">
+      <img src="./assets/rag-juridico.jpg" width="100%" />
+      <h4>RAG jurídico</h4>
+      <p>Scraping, clasificación documental, embeddings y consulta con fuentes.</p>
+    </td>
+    <td width="33%">
+      <img src="./assets/cocacola-batak.jpg" width="100%" />
+      <h4>Coca-Cola Batak</h4>
+      <p>Mesa interactiva con 16 pulsadores, control y conteo de puntaje.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%">
+      <img src="./assets/jugo-hit.jpg" width="100%" />
+      <h4>Jugo HIT</h4>
+      <p>Juego de carros desarrollado en Unity para activación de marca.</p>
+    </td>
+    <td width="33%">
+      <img src="./assets/lemon-joy.jpg" width="100%" />
+      <h4>Lemon Joy</h4>
+      <p>Experiencia con cámara y seguimiento facial/cabeza.</p>
+    </td>
+    <td width="33%">
+      <img src="./assets/instaface.jpg" width="100%" />
+      <h4>Instaface</h4>
+      <p>Experiencia digital con captura y transformación visual.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## Experiencia previa
 
-### Banco Davivienda
-
-**Aprendiz profesional - Automatización y análisis de datos**
+**Banco Davivienda**  
+Aprendiz profesional - Automatización y análisis de datos  
 2025
 
-* Desarrollo de herramientas, tableros, macros y cruces de bases de datos.
-* Automatización de procesos internos con Python.
-* Ejecución y mantenimiento de bots RPA.
-* Análisis y visualización de datos.
-
-### G2i / Outlier
-
-**Freelancer - RLHF Programming Specialist**
+**G2i / Outlier**  
+Freelancer - RLHF Programming Specialist  
 2024 - 2025
-
-* Evaluación de respuestas generadas por modelos de inteligencia artificial.
-* Diseño de prompts.
-* Desarrollo de scripts para validar y mejorar respuestas.
-* Apoyo a procesos de alineación y entrenamiento supervisado de modelos de lenguaje.
 
 ---
 
 ## Formación
 
-**Universidad Militar Nueva Granada**
-Ingeniería Mecatrónica
-2019 - 2025
-
-**SENA / Liceo Moderno Walt Whitman**
-Formación técnica / tecnológica
-2015 - 2018
+**Universidad Militar Nueva Granada**  
+Ingeniería Mecatrónica · 2019 - 2025
 
 ---
 
-## Certificaciones
+## GitHub
 
-* Google Data Analytics - Google / Coursera
-* IBM AI Engineering - IBM
-* Data Analysis with Python - freeCodeCamp
-* Microsoft Azure AI
-* Machine Learning
-
----
-
-## Intereses profesionales
-
-* Inteligencia artificial aplicada
-* Automatización de procesos
-* RAG y agentes de IA
-* Visión por computador
-* Data engineering
-* Desarrollo web
-* Integración hardware/software
-* Experiencias interactivas
-* Productos tecnológicos para eventos y marcas
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=JuanVH-Coder&show_icons=true&theme=default&hide_border=true" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanVH-Coder&layout=compact&theme=default&hide_border=true" height="160" />
+</p>
 
 ---
 
 ## Contacto
 
-Correo: [juanvivash15@gmail.com](mailto:juanvivash15@gmail.com)
-GitHub: [JuanVH-Coder](https://github.com/JuanVH-Coder)
+Correo: **juanvivash15@gmail.com**  
+GitHub: [JuanVH-Coder](https://github.com/JuanVH-Coder)  
 LinkedIn: [Juan Esteban Vivas Hernández](https://linkedin.com/in/juan-esteban-vivas-hernández-041501219)
